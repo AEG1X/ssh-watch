@@ -1,6 +1,6 @@
 # SSH Watch
 
-Le projet à pour but de faciliter la lecture des logs de connexion à des serveurs SSH, ainsi qu'a suivre les connexions suspectes et d'aider les personnes en charge du serveur à maintenir la sécurité.
+Le projet a pour but de faciliter la lecture des logs de connexion à des serveurs SSH, ainsi qu'à suivre les connexions suspectes et d'aider les personnes en charge du serveur à maintenir la sécurité.
 
 ## Pourquoi ce projet
 
@@ -8,7 +8,7 @@ En tant qu'étudiant en cybersécurité, ce projet me permettra d'apprendre à g
 
 ## Avancement
 
-- [ ] v0.1 - Lecture de logs simples retour du nombre d'événements type (Utilisateurs invalides, Connexion réussies, Connexion echouées)
+- [x] v0.1 - Lecture de logs simples, retour du nombre d'événements type (Utilisateurs invalides, Connexions réussies, Connexions echouées)
 - [ ] v0.2 - Récupérer les dates, l'ip, utilisateurs de ces dits événements
 - [ ] v0.3 - Classer les ip les plus récurrentes
 - [ ] v0.4 - Lister les noms d'utilisateurs essayés
